@@ -1,0 +1,150 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FDFBF7; /* Cor de fundo baunilha */
+    color: #333;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+.logo span {
+    color: #E85A81; /* Muda só as letras 'VV' para rosa */
+}
+
+.carrinho-icone {
+    font-size: 20px;
+    background: #fdf2e9;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(135deg, #E85A81, #FF9EAA); /* Tons de Rosa */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.banner h2 {
+    margin-bottom: 10px;
+}
+
+/* Container de Produtos */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.titulo-secao {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card do Produto */
+.card-produto {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.foto-placeholder {
+    background-color: #e0e0e0;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+.preco {
+    font-size: 18px;
+    font-weight: bold;
+    color: #27ae60;
+    margin: 10px 0;
+}
+
+.btn-comprar {
+    background-color: #E85A81; /* Botão Rosa */
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.btn-comprar:hover {
+    background-color: #D4426A; /* Rosa um pouco mais escuro ao passar o mouse */
+}
+
+/* Seção Nossa História */
+.nossa-historia {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    margin-top: 40px;
+    border-top: 2px solid #FDFBF7;
+    text-align: center;
+}
+
+.historia-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.historia-container h2 {
+    color: #E85A81; /* Rosa da marca */
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.historia-container p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.6; /* Aumenta o espaçamento entre linhas para facilitar a leitura */
+}
+/* Rodapé */
+.rodape {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+}
